@@ -1,0 +1,27 @@
+ [{
+        "firstname"  : "automation1" ,
+        "lastname" : "test1",
+        "address" : "qwerty",
+        "city" : "qwer",
+        "state" : "kghfgh",
+        "zipcode": "123123",
+        "phonenumber" : "5555555555",
+        "ssn" : "4444",
+       "username" : "tester1",
+        "password" : "tester1",
+        "confirmpassword" : "tester1"
+    },
+ {
+        "firstname"  : "automation2" ,
+        "lastname" : "test2",
+        "address" : "qwerty",
+        "city" : "qwer",
+        "state" : "kghfgh",
+        "zipcode": "123123",
+        "phonenumber" : "5555555555",
+        "ssn" : "4444",
+       "username" : "tester2",
+        "password" : "tester2",
+        "confirmpassword" : "tester2"
+    }
+] 
